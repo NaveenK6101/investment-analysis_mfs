@@ -12,6 +12,13 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent  # the data/ folder, wherever the repo is checked out
 
+# categories made of real equity/multi-asset mutual funds: a week without their NAVs is not a finished week
+EQUITY_MF_CATEGORIES = {
+    "Small Cap", "Large Cap", "Flexi Cap", "Multi Cap", "Multi Asset",
+    "Banking & Financial Services", "Pharma & Healthcare", "Technology / IT",
+    "Consumption / FMCG", "Infrastructure", "PSU", "Energy & Power", "Manufacturing",
+}
+
 
 def main() -> None:
     cap = json.load(open(BASE / "leaderboard_full_dataset.json", encoding="utf-8"))
@@ -117,6 +124,13 @@ def main() -> None:
     all_series = [f["values"] for f in funds] + [b["values"] for b in bench_by_key.values()]
     n = len(all_dates)
     while n > 1 and sum(1 for s in all_series if s[n - 1] is not None) / len(all_series) < 0.5:
+        n -= 1
+    # The other datasets (ETF themes, crypto, NPS...) now outnumber the equity mutual funds, so the rule above no
+    # longer notices a week whose fund NAVs are missing: mfapi.in can run a day behind AMFI, the fund and sector
+    # builders then drop that week, and it came back here half empty (runs of 4-5 Dec 2026 failed the gate). Also
+    # trim any trailing week for which fewer than half the equity mutual-fund series have a value.
+    mf_series = [f["values"] for f in funds if f["category"] in EQUITY_MF_CATEGORIES]
+    while n > 1 and mf_series and sum(1 for s in mf_series if s[n - 1] is not None) / len(mf_series) < 0.5:
         n -= 1
     # A weekly point is labelled by its Friday. Run mid-week (say a Wednesday) and this week's
     # partial data would otherwise be published under the coming Friday's label, as if the week

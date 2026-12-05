@@ -15,6 +15,9 @@ on:
     # Saturday 12:00 IST (06:30 UTC). By then Friday's fund NAVs, index closes, SIF NAVs and the
     # next-day-published NPS NAVs are all out, and Friday's weekly bucket is complete.
     - cron: "30 6 * * 6"
+    # Sunday retry at the same time: if a source was a day late on Saturday (mfapi.in can lag AMFI), the run
+    # fails the gate and this one picks up the same Friday. After a good Saturday it changes little.
+    - cron: "30 6 * * 0"
   workflow_dispatch:
     inputs:
       full_universe_check:

@@ -2,3 +2,6 @@
 pandas==2.3.3
 numpy==2.3.5
 requests==2.32.5
+openpyxl==3.1.5   # portfolio overlap: AMC disclosure workbooks
+xlrd==2.0.2       # old-format .xls disclosures
+lxml==6.1.1       # .xls files that are really HTML tables
