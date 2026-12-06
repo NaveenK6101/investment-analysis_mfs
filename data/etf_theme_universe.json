@@ -1,6 +1,6 @@
 {
-"built": "2026-11-11",
-"scanned": 3157,
+"built": "2026-12-06",
+"scanned": 3194,
 "etfs": [
 {
 "symbol": "AAAU",
@@ -8,31 +8,31 @@
 "theme": "Gold / silver / precious metals",
 "first": "2018-08",
 "age_y": 8.3,
-"dollar_vol_m": 13.8
+"dollar_vol_m": 13.9
 },
 {
 "symbol": "AIQ",
 "name": "Global X Artificial Intelligence & Technology ETF",
 "theme": "AI / robotics / automation",
 "first": "2018-05",
-"age_y": 8.5,
-"dollar_vol_m": 24.9
+"age_y": 8.6,
+"dollar_vol_m": 22.4
 },
 {
 "symbol": "AIRR",
 "name": "First Trust RBA American Industrial Renaissance ETF",
 "theme": "Industrials / transport",
 "first": "2014-04",
-"age_y": 12.6,
-"dollar_vol_m": 88.7
+"age_y": 12.7,
+"dollar_vol_m": 86.3
 },
 {
 "symbol": "AIVC",
 "name": "Amplify Bloomberg AI Equal Weight ETF",
 "theme": "AI / robotics / automation",
 "first": "2016-04",
-"age_y": 10.6,
-"dollar_vol_m": 1.9
+"age_y": 10.7,
+"dollar_vol_m": 2.1
 },
 {
 "symbol": "AMLP",
@@ -40,14 +40,14 @@
 "theme": "Oil & gas / energy",
 "first": "2010-09",
 "age_y": 16.2,
-"dollar_vol_m": 69.6
+"dollar_vol_m": 69.4
 },
 {
 "symbol": "AMZA",
 "name": "InfraCap MLP ETF",
 "theme": "Oil & gas / energy",
 "first": "2014-11",
-"age_y": 12.0,
+"age_y": 12.1,
 "dollar_vol_m": 1.7
 },
 {
@@ -55,48 +55,48 @@
 "name": "ARK Blockchain & Fintech Innovation ETF",
 "theme": "Fintech / payments",
 "first": "2019-02",
-"age_y": 7.7,
-"dollar_vol_m": 1.5
+"age_y": 7.8,
+"dollar_vol_m": 1.8
 },
 {
 "symbol": "ARKG",
 "name": "ARK Genomic Revolution ETF",
 "theme": "Biotech / genomics",
 "first": "2014-11",
-"age_y": 12.0,
-"dollar_vol_m": 185.5
+"age_y": 12.1,
+"dollar_vol_m": 201.9
 },
 {
 "symbol": "ARKQ",
 "name": "ARK Autonomous Technology & Robotics ETF",
 "theme": "AI / robotics / automation",
 "first": "2014-10",
-"age_y": 12.1,
-"dollar_vol_m": 18.7
+"age_y": 12.2,
+"dollar_vol_m": 16.1
 },
 {
 "symbol": "ARKW",
 "name": "ARK Next Generation Internet ETF",
 "theme": "Internet / e-commerce",
 "first": "2014-10",
-"age_y": 12.1,
-"dollar_vol_m": 12.9
+"age_y": 12.2,
+"dollar_vol_m": 12.1
 },
 {
 "symbol": "ARKX",
 "name": "ARK Space & Defense Innovation ETF",
 "theme": "Defense / aerospace",
 "first": "2021-03",
-"age_y": 5.7,
-"dollar_vol_m": 5.6
+"age_y": 5.8,
+"dollar_vol_m": 4.1
 },
 {
 "symbol": "ARTY",
 "name": "iShares Future AI & Tech ETF",
 "theme": "AI / robotics / automation",
 "first": "2018-06",
-"age_y": 8.4,
-"dollar_vol_m": 9.8
+"age_y": 8.5,
+"dollar_vol_m": 8.9
 },
 {
 "symbol": "AVRE",
@@ -104,46 +104,46 @@
 "theme": "Real estate",
 "first": "2021-09",
 "age_y": 5.2,
-"dollar_vol_m": 1.1
+"dollar_vol_m": 1.0
 },
 {
 "symbol": "BBC",
 "name": "Virtus Biotech Clinical Trials ETF",
 "theme": "Biotech / genomics",
 "first": "2015-01",
-"age_y": 11.8,
-"dollar_vol_m": 1.2
+"age_y": 11.9,
+"dollar_vol_m": 1.5
 },
 {
 "symbol": "BBH",
 "name": "VanEck Biotech ETF",
 "theme": "Biotech / genomics",
 "first": "1999-12",
-"age_y": 26.9,
-"dollar_vol_m": 1.9
+"age_y": 27.0,
+"dollar_vol_m": 2.7
 },
 {
 "symbol": "BBP",
 "name": "Virtus Biotech ETF",
 "theme": "Biotech / genomics",
 "first": "2015-01",
-"age_y": 11.8,
-"dollar_vol_m": 1.1
+"age_y": 11.9,
+"dollar_vol_m": 1.2
 },
 {
 "symbol": "BBRE",
 "name": "JPMorgan BetaBuilders MSCI U.S. REIT ETF",
 "theme": "Real estate",
 "first": "2018-06",
-"age_y": 8.4,
-"dollar_vol_m": 1.9
+"age_y": 8.5,
+"dollar_vol_m": 2.0
 },
 {
 "symbol": "BCD",
 "name": "abrdn Bloomberg All Commodity Longer Dated Strategy K-1 Free ETF",
 "theme": "Broad commodities",
 "first": "2017-04",
-"age_y": 9.6,
+"age_y": 9.7,
 "dollar_vol_m": 2.0
 },
 {
@@ -151,88 +151,96 @@
 "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
 "theme": "Broad commodities",
 "first": "2017-04",
-"age_y": 9.6,
-"dollar_vol_m": 37.4
+"age_y": 9.7,
+"dollar_vol_m": 37.6
 },
 {
 "symbol": "BITO",
 "name": "ProShares Bitcoin ETF",
 "theme": "Crypto / blockchain",
 "first": "2021-10",
-"age_y": 5.1,
-"dollar_vol_m": 226.9
+"age_y": 5.2,
+"dollar_vol_m": 190.5
 },
 {
 "symbol": "BKCH",
 "name": "Global X Blockchain ETF",
 "theme": "Crypto / blockchain",
 "first": "2021-07",
-"age_y": 5.3,
-"dollar_vol_m": 1.3
+"age_y": 5.4,
+"dollar_vol_m": 1.1
 },
 {
 "symbol": "BLOK",
 "name": "Amplify Blockchain Technology ETF",
 "theme": "Crypto / blockchain",
 "first": "2018-01",
-"age_y": 8.8,
-"dollar_vol_m": 3.6
+"age_y": 8.9,
+"dollar_vol_m": 3.0
 },
 {
 "symbol": "BNO",
 "name": "United States Brent Oil Fund, LP ETV",
 "theme": "Oil & gas / energy",
 "first": "2010-07",
-"age_y": 16.3,
-"dollar_vol_m": 126.0
+"age_y": 16.4,
+"dollar_vol_m": 109.1
+},
+{
+"symbol": "BOAT",
+"name": "SonicShares Global Shipping ETF",
+"theme": "Industrials / transport",
+"first": "2021-08",
+"age_y": 5.3,
+"dollar_vol_m": 2.4
 },
 {
 "symbol": "BOTZ",
 "name": "Global X Robotics & Artificial Intelligence ETF",
 "theme": "AI / robotics / automation",
 "first": "2016-10",
-"age_y": 10.1,
-"dollar_vol_m": 30.1
+"age_y": 10.2,
+"dollar_vol_m": 29.0
 },
 {
 "symbol": "BUG",
 "name": "Global X Cybersecurity ETF",
 "theme": "Cybersecurity",
 "first": "2019-10",
-"age_y": 7.1,
-"dollar_vol_m": 16.5
+"age_y": 7.2,
+"dollar_vol_m": 30.3
 },
 {
 "symbol": "BWET",
 "name": "Breakwave Tanker Shipping ETF",
 "theme": "Industrials / transport",
 "first": "2023-05",
-"age_y": 3.5,
-"dollar_vol_m": 14.3
+"age_y": 3.6,
+"dollar_vol_m": 14.1
 },
 {
 "symbol": "CEF",
 "name": "Sprott Physical Gold and Silver Trust Units",
 "theme": "Gold / silver / precious metals",
 "first": "1986-04",
-"age_y": 40.6,
-"dollar_vol_m": 113.9
+"age_y": 40.7,
+"dollar_vol_m": 117.2
 },
 {
 "symbol": "CGW",
 "name": "Invesco S&P Global Water Index ETF",
 "theme": "Utilities / infrastructure",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 1.7
+"age_y": 19.5,
+"dollar_vol_m": 1.6
 },
 {
 "symbol": "CHAT",
 "name": "Roundhill Generative AI & Technology ETF",
 "theme": "AI / robotics / automation",
 "first": "2023-05",
-"age_y": 3.5,
-"dollar_vol_m": 10.0
+"age_y": 3.6,
+"dollar_vol_m": 8.5
 },
 {
 "symbol": "CIBR",
@@ -240,14 +248,14 @@
 "theme": "Cybersecurity",
 "first": "2015-08",
 "age_y": 11.3,
-"dollar_vol_m": 171.8
+"dollar_vol_m": 188.3
 },
 {
 "symbol": "CLOU",
 "name": "Global X Cloud Computing ETF",
 "theme": "Cloud / software",
 "first": "2019-04",
-"age_y": 7.6,
+"age_y": 7.7,
 "dollar_vol_m": 1.9
 },
 {
@@ -255,40 +263,48 @@
 "name": "iShares Bloomberg Roll Select Commodity Strategy ETF",
 "theme": "Broad commodities",
 "first": "2018-04",
-"age_y": 8.6,
-"dollar_vol_m": 1.4
+"age_y": 8.7,
+"dollar_vol_m": 1.2
 },
 {
 "symbol": "COM",
 "name": "Direxion Auspice Broad Commodity Strategy ETF",
 "theme": "Broad commodities",
 "first": "2017-04",
-"age_y": 9.6,
-"dollar_vol_m": 3.7
+"age_y": 9.7,
+"dollar_vol_m": 2.8
+},
+{
+"symbol": "COMB",
+"name": "GraniteShares Bloomberg Commodity Broad Strategy No K-1 ETF",
+"theme": "Broad commodities",
+"first": "2017-08",
+"age_y": 9.3,
+"dollar_vol_m": 1.4
 },
 {
 "symbol": "COMT",
 "name": "iShares GSCI Commodity Dynamic Roll Strategy ETF",
 "theme": "Broad commodities",
 "first": "2014-11",
-"age_y": 12.0,
-"dollar_vol_m": 11.3
+"age_y": 12.1,
+"dollar_vol_m": 9.7
 },
 {
 "symbol": "COPX",
 "name": "Global X Copper Miners ETF",
 "theme": "Copper / base metals",
 "first": "2010-05",
-"age_y": 16.5,
-"dollar_vol_m": 266.2
+"age_y": 16.6,
+"dollar_vol_m": 248.6
 },
 {
 "symbol": "CPER",
 "name": "United States Copper Index Fund ETV",
 "theme": "Copper / base metals",
 "first": "2011-12",
-"age_y": 14.9,
-"dollar_vol_m": 22.5
+"age_y": 15.0,
+"dollar_vol_m": 19.8
 },
 {
 "symbol": "CRAK",
@@ -296,94 +312,94 @@
 "theme": "Oil & gas / energy",
 "first": "2015-09",
 "age_y": 11.2,
-"dollar_vol_m": 23.8
+"dollar_vol_m": 28.3
 },
 {
 "symbol": "DBA",
 "name": "Invesco DB Agriculture Fund",
 "theme": "Agriculture / food",
 "first": "2007-02",
-"age_y": 19.7,
-"dollar_vol_m": 33.6
+"age_y": 19.8,
+"dollar_vol_m": 31.5
 },
 {
 "symbol": "DBB",
 "name": "Invesco DB Base Metals Fund",
 "theme": "Copper / base metals",
 "first": "2007-02",
-"age_y": 19.7,
-"dollar_vol_m": 6.8
+"age_y": 19.8,
+"dollar_vol_m": 5.6
 },
 {
 "symbol": "DBC",
 "name": "Invesco DB Commodity Index Tracking Fund",
 "theme": "Broad commodities",
 "first": "2006-03",
-"age_y": 20.7,
-"dollar_vol_m": 30.1
+"age_y": 20.8,
+"dollar_vol_m": 27.2
 },
 {
 "symbol": "DBE",
 "name": "Invesco DB Energy Fund",
 "theme": "Oil & gas / energy",
 "first": "2007-02",
-"age_y": 19.7,
-"dollar_vol_m": 1.7
+"age_y": 19.8,
+"dollar_vol_m": 1.8
 },
 {
 "symbol": "DBO",
 "name": "Invesco DB Oil Fund",
 "theme": "Oil & gas / energy",
 "first": "2007-02",
-"age_y": 19.7,
-"dollar_vol_m": 13.0
+"age_y": 19.8,
+"dollar_vol_m": 11.7
 },
 {
 "symbol": "DBP",
 "name": "Invesco DB Precious Metals Fund",
 "theme": "Gold / silver / precious metals",
 "first": "2007-02",
-"age_y": 19.7,
-"dollar_vol_m": 1.4
+"age_y": 19.8,
+"dollar_vol_m": 1.3
 },
 {
 "symbol": "DFAR",
 "name": "DFA Real Estate Securities Portfolio ETF Class Shares",
 "theme": "Real estate",
 "first": "2022-02",
-"age_y": 4.7,
-"dollar_vol_m": 13.4
+"age_y": 4.8,
+"dollar_vol_m": 12.9
 },
 {
 "symbol": "DFGR",
 "name": "Dimensional Global Real Estate ETF",
 "theme": "Real estate",
 "first": "2022-12",
-"age_y": 3.9,
-"dollar_vol_m": 3.8
+"age_y": 4.0,
+"dollar_vol_m": 4.2
 },
 {
 "symbol": "DFNL",
 "name": "Davis Select Financial ETF",
 "theme": "Banks / financials",
 "first": "2017-02",
-"age_y": 9.7,
-"dollar_vol_m": 1.8
+"age_y": 9.8,
+"dollar_vol_m": 1.9
 },
 {
 "symbol": "DTCR",
 "name": "Global X Data Center & Digital Infrastructure ETF",
 "theme": "Cloud / software",
 "first": "2020-10",
-"age_y": 6.1,
-"dollar_vol_m": 7.5
+"age_y": 6.2,
+"dollar_vol_m": 6.9
 },
 {
 "symbol": "EMLP",
 "name": "First Trust North American Energy Infrastructure Fund",
 "theme": "Oil & gas / energy",
 "first": "2012-07",
-"age_y": 14.3,
+"age_y": 14.4,
 "dollar_vol_m": 12.4
 },
 {
@@ -391,15 +407,15 @@
 "name": "EMQQ The Emerging Markets Internet ETF",
 "theme": "Internet / e-commerce",
 "first": "2014-12",
-"age_y": 11.9,
-"dollar_vol_m": 1.4
+"age_y": 12.0,
+"dollar_vol_m": 1.3
 },
 {
 "symbol": "ENFR",
 "name": "Alerian Energy Infrastructure ETF",
 "theme": "Oil & gas / energy",
 "first": "2013-11",
-"age_y": 13.0,
+"age_y": 13.1,
 "dollar_vol_m": 3.4
 },
 {
@@ -407,7 +423,7 @@
 "name": "Grayscale Ethereum Staking ETF Shares",
 "theme": "Crypto / blockchain",
 "first": "2019-06",
-"age_y": 7.4,
+"age_y": 7.5,
 "dollar_vol_m": 8.4
 },
 {
@@ -415,239 +431,239 @@
 "name": "iShares MSCI Europe Financials ETF",
 "theme": "Banks / financials",
 "first": "2010-03",
-"age_y": 16.7,
-"dollar_vol_m": 60.9
+"age_y": 16.8,
+"dollar_vol_m": 61.3
 },
 {
 "symbol": "EXI",
 "name": "iShares Global Industrials ETF",
 "theme": "Industrials / transport",
 "first": "2006-10",
-"age_y": 20.1,
-"dollar_vol_m": 11.3
+"age_y": 20.2,
+"dollar_vol_m": 12.4
 },
 {
 "symbol": "FAN",
 "name": "First Trust Global Wind Energy ETF",
 "theme": "Solar / wind / clean energy",
 "first": "2008-07",
-"age_y": 18.3,
-"dollar_vol_m": 2.1
+"age_y": 18.4,
+"dollar_vol_m": 1.5
 },
 {
 "symbol": "FBT",
 "name": "First Trust Amex Biotech Index Fund",
 "theme": "Biotech / genomics",
 "first": "2006-07",
-"age_y": 20.3,
-"dollar_vol_m": 18.0
+"age_y": 20.4,
+"dollar_vol_m": 18.8
 },
 {
 "symbol": "FCG",
 "name": "First Trust Natural Gas ETF",
 "theme": "Oil & gas / energy",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 24.9
+"age_y": 19.5,
+"dollar_vol_m": 24.2
 },
 {
 "symbol": "FDIS",
 "name": "Fidelity MSCI Consumer Discretionary Index ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 10.8
+"age_y": 13.1,
+"dollar_vol_m": 11.3
 },
 {
 "symbol": "FDN",
 "name": "First Trust DJ Internet Index Fund",
 "theme": "Internet / e-commerce",
 "first": "2006-07",
-"age_y": 20.3,
-"dollar_vol_m": 84.6
+"age_y": 20.4,
+"dollar_vol_m": 66.6
 },
 {
 "symbol": "FENY",
 "name": "Fidelity MSCI Energy Index ETF",
 "theme": "Oil & gas / energy",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 48.1
+"age_y": 13.1,
+"dollar_vol_m": 45.4
 },
 {
 "symbol": "FHLC",
 "name": "Fidelity MSCI Health Care Index ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 18.5
+"age_y": 13.1,
+"dollar_vol_m": 21.3
 },
 {
 "symbol": "FIDU",
 "name": "Fidelity MSCI Industrials Index ETF",
 "theme": "Industrials / transport",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 14.0
+"age_y": 13.1,
+"dollar_vol_m": 15.2
 },
 {
 "symbol": "FINX",
 "name": "Global X FinTech ETF",
 "theme": "Fintech / payments",
 "first": "2016-10",
-"age_y": 10.1,
-"dollar_vol_m": 1.7
+"age_y": 10.2,
+"dollar_vol_m": 1.6
 },
 {
 "symbol": "FIW",
 "name": "First Trust Water ETF",
 "theme": "Utilities / infrastructure",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 5.8
+"age_y": 19.5,
+"dollar_vol_m": 5.6
 },
 {
 "symbol": "FMAT",
 "name": "Fidelity MSCI Materials Index ETF",
 "theme": "Metals & mining",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 3.2
+"age_y": 13.1,
+"dollar_vol_m": 3.3
 },
 {
 "symbol": "FNCL",
 "name": "Fidelity MSCI Financials Index ETF",
 "theme": "Banks / financials",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 9.3
+"age_y": 13.1,
+"dollar_vol_m": 10.1
 },
 {
 "symbol": "FREL",
 "name": "Fidelity MSCI Real Estate Index ETF",
 "theme": "Real estate",
 "first": "2015-03",
-"age_y": 11.7,
-"dollar_vol_m": 8.4
+"age_y": 11.8,
+"dollar_vol_m": 8.8
 },
 {
 "symbol": "FRI",
 "name": "First Trust S&P REIT Index Fund",
 "theme": "Real estate",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 1.2
+"age_y": 19.5,
+"dollar_vol_m": 1.3
 },
 {
 "symbol": "FSTA",
 "name": "Fidelity MSCI Consumer Staples Index ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 8.7
+"age_y": 13.1,
+"dollar_vol_m": 10.1
 },
 {
 "symbol": "FTGC",
 "name": "First Trust Global Tactical Commodity Strategy Fund",
 "theme": "Broad commodities",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 19.4
+"age_y": 13.1,
+"dollar_vol_m": 18.3
 },
 {
 "symbol": "FTXH",
 "name": "First Trust Nasdaq Pharmaceuticals ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2016-10",
-"age_y": 10.1,
-"dollar_vol_m": 14.6
+"age_y": 10.2,
+"dollar_vol_m": 16.4
 },
 {
 "symbol": "FTXL",
 "name": "First Trust Nasdaq Semiconductor ETF",
 "theme": "Semiconductors",
 "first": "2016-10",
-"age_y": 10.1,
-"dollar_vol_m": 60.4
+"age_y": 10.2,
+"dollar_vol_m": 52.3
 },
 {
 "symbol": "FTXN",
 "name": "First Trust Nasdaq Oil & Gas ETF",
 "theme": "Oil & gas / energy",
 "first": "2016-10",
-"age_y": 10.1,
-"dollar_vol_m": 37.0
+"age_y": 10.2,
+"dollar_vol_m": 27.4
 },
 {
 "symbol": "FTXO",
 "name": "First Trust Nasdaq Bank ETF",
 "theme": "Banks / financials",
 "first": "2016-11",
-"age_y": 10.0,
-"dollar_vol_m": 3.9
+"age_y": 10.1,
+"dollar_vol_m": 3.6
 },
 {
 "symbol": "FTXR",
 "name": "First Trust Nasdaq Transportation ETF",
 "theme": "Industrials / transport",
 "first": "2016-10",
-"age_y": 10.1,
-"dollar_vol_m": 19.3
+"age_y": 10.2,
+"dollar_vol_m": 18.2
 },
 {
 "symbol": "FUTY",
 "name": "Fidelity MSCI Utilities Index ETF",
 "theme": "Utilities / infrastructure",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 24.4
+"age_y": 13.1,
+"dollar_vol_m": 25.6
 },
 {
 "symbol": "FXH",
 "name": "First Trust Health Care AlphaDEX",
 "theme": "Healthcare / pharma / devices",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 6.4
+"age_y": 19.5,
+"dollar_vol_m": 7.4
 },
 {
 "symbol": "FXN",
 "name": "First Trust Energy AlphaDEX Fund",
 "theme": "Oil & gas / energy",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 24.9
+"age_y": 19.5,
+"dollar_vol_m": 31.6
 },
 {
 "symbol": "FXO",
 "name": "First Trust Financials AlphaDEX",
 "theme": "Banks / financials",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 3.7
+"age_y": 19.5,
+"dollar_vol_m": 3.9
 },
 {
 "symbol": "FXR",
 "name": "First Trust Industrials AlphaDEX",
 "theme": "Industrials / transport",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 2.5
+"age_y": 19.5,
+"dollar_vol_m": 2.7
 },
 {
 "symbol": "FXU",
 "name": "First Trust Utilities AlphaDEX Fund",
 "theme": "Utilities / infrastructure",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 11.8
+"age_y": 19.5,
+"dollar_vol_m": 12.2
 },
 {
 "symbol": "FXZ",
 "name": "First Trust Materials AlphaDEX Fund",
 "theme": "Metals & mining",
 "first": "2007-06",
-"age_y": 19.4,
+"age_y": 19.5,
 "dollar_vol_m": 3.9
 },
 {
@@ -655,95 +671,95 @@
 "name": "Grayscale Bitcoin Trust (BTC)",
 "theme": "Crypto / blockchain",
 "first": "2015-06",
-"age_y": 11.4,
-"dollar_vol_m": 105.0
+"age_y": 11.5,
+"dollar_vol_m": 103.9
 },
 {
 "symbol": "GCC",
 "name": "WisdomTree EnhancedContinuous Commodity Index Fund",
 "theme": "Broad commodities",
 "first": "2008-02",
-"age_y": 18.7,
-"dollar_vol_m": 1.7
+"age_y": 18.8,
+"dollar_vol_m": 2.1
 },
 {
 "symbol": "GDE",
 "name": "WisdomTree Efficient Gold Plus Equity Strategy Fund",
 "theme": "Gold / silver / precious metals",
 "first": "2022-03",
-"age_y": 4.7,
-"dollar_vol_m": 1.6
+"age_y": 4.8,
+"dollar_vol_m": 1.5
 },
 {
 "symbol": "GDX",
 "name": "VanEck Gold Miners ETF",
 "theme": "Gold miners",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 1862.0
+"age_y": 20.5,
+"dollar_vol_m": 1945.4
 },
 {
 "symbol": "GDXJ",
 "name": "VanEck Junior Gold Miners ETF",
 "theme": "Gold miners",
 "first": "2009-12",
-"age_y": 16.9,
-"dollar_vol_m": 551.8
+"age_y": 17.0,
+"dollar_vol_m": 527.4
 },
 {
 "symbol": "GII",
 "name": "State Street SPDR S&P Global Infrastructure ETF",
 "theme": "Utilities / infrastructure",
 "first": "2007-02",
-"age_y": 19.7,
-"dollar_vol_m": 3.4
+"age_y": 19.8,
+"dollar_vol_m": 3.5
 },
 {
 "symbol": "GLD",
 "name": "SPDR Gold Shares",
 "theme": "Gold / silver / precious metals",
 "first": "2004-12",
-"age_y": 21.9,
-"dollar_vol_m": 3235.6
+"age_y": 22.0,
+"dollar_vol_m": 3403.4
 },
 {
 "symbol": "GLDM",
 "name": "SPDR Gold MiniShares Trust",
 "theme": "Gold / silver / precious metals",
 "first": "2018-06",
-"age_y": 8.4,
-"dollar_vol_m": 83.3
+"age_y": 8.5,
+"dollar_vol_m": 87.8
 },
 {
 "symbol": "GLTR",
 "name": "abrdn Physical Precious Metals Basket Shares ETF",
 "theme": "Gold / silver / precious metals",
 "first": "2010-11",
-"age_y": 16.0,
-"dollar_vol_m": 11.7
+"age_y": 16.1,
+"dollar_vol_m": 12.4
 },
 {
 "symbol": "GNR",
 "name": "State Street SPDR S&P Global Natural Resources ETF",
 "theme": "Oil & gas / energy",
 "first": "2010-10",
-"age_y": 16.1,
-"dollar_vol_m": 23.6
+"age_y": 16.2,
+"dollar_vol_m": 24.5
 },
 {
 "symbol": "GOAU",
 "name": "US Global GO Gold and Precious Metal Miners ETF",
 "theme": "Gold / silver / precious metals",
 "first": "2017-07",
-"age_y": 9.3,
-"dollar_vol_m": 1.1
+"age_y": 9.4,
+"dollar_vol_m": 1.0
 },
 {
 "symbol": "GQRE",
 "name": "Northern Trust Global Quality Real Estate ETF",
 "theme": "Real estate",
 "first": "2013-12",
-"age_y": 12.9,
+"age_y": 13.0,
 "dollar_vol_m": 1.7
 },
 {
@@ -751,8 +767,8 @@
 "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
 "theme": "Solar / wind / clean energy",
 "first": "2009-12",
-"age_y": 16.9,
-"dollar_vol_m": 120.8
+"age_y": 17.0,
+"dollar_vol_m": 110.9
 },
 {
 "symbol": "GSG",
@@ -760,119 +776,119 @@
 "theme": "Broad commodities",
 "first": "2006-08",
 "age_y": 20.3,
-"dollar_vol_m": 39.0
+"dollar_vol_m": 39.3
 },
 {
 "symbol": "GUNR",
 "name": "Northern Trust Morningstar Global Upstream Natural Resources ETF",
 "theme": "Oil & gas / energy",
 "first": "2011-10",
-"age_y": 15.1,
-"dollar_vol_m": 24.4
+"age_y": 15.2,
+"dollar_vol_m": 24.0
 },
 {
 "symbol": "HACK",
 "name": "Amplify Cybersecurity ETF",
 "theme": "Cybersecurity",
 "first": "2014-12",
-"age_y": 11.9,
-"dollar_vol_m": 30.5
+"age_y": 12.0,
+"dollar_vol_m": 39.7
 },
 {
 "symbol": "HAP",
 "name": "VanEck Natural Resources ETF",
 "theme": "Oil & gas / energy",
 "first": "2008-12",
-"age_y": 17.9,
-"dollar_vol_m": 2.2
+"age_y": 18.0,
+"dollar_vol_m": 2.1
 },
 {
 "symbol": "HAUZ",
 "name": "Xtrackers International Real Estate ETF",
 "theme": "Real estate",
 "first": "2013-10",
-"age_y": 13.1,
-"dollar_vol_m": 2.5
+"age_y": 13.2,
+"dollar_vol_m": 2.6
 },
 {
 "symbol": "HGER",
 "name": "Harbor Commodity All-Weather Strategy ETF",
 "theme": "Broad commodities",
 "first": "2022-02",
-"age_y": 4.7,
-"dollar_vol_m": 10.7
+"age_y": 4.8,
+"dollar_vol_m": 10.4
 },
 {
 "symbol": "IAI",
 "name": "iShares U.S. Broker-Dealers & Securities Exchanges ETF",
 "theme": "Banks / financials",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 16.9
+"age_y": 20.5,
+"dollar_vol_m": 15.4
 },
 {
 "symbol": "IAK",
 "name": "iShares U.S. Insurance ETF",
 "theme": "Banks / financials",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 14.2
+"age_y": 20.5,
+"dollar_vol_m": 16.9
 },
 {
 "symbol": "IAT",
 "name": "iShares U.S. Regional Banks ETF",
 "theme": "Banks / financials",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 12.4
+"age_y": 20.5,
+"dollar_vol_m": 18.4
 },
 {
 "symbol": "IAU",
 "name": "iShares Gold Trust Shares",
 "theme": "Gold / silver / precious metals",
 "first": "2005-02",
-"age_y": 21.7,
-"dollar_vol_m": 440.9
+"age_y": 21.8,
+"dollar_vol_m": 446.8
 },
 {
 "symbol": "IAUM",
 "name": "iShares Gold Trust Micro Shares",
 "theme": "Gold / silver / precious metals",
 "first": "2021-06",
-"age_y": 5.4,
-"dollar_vol_m": 29.5
+"age_y": 5.5,
+"dollar_vol_m": 28.0
 },
 {
 "symbol": "IBB",
 "name": "iShares Biotechnology ETF",
 "theme": "Biotech / genomics",
 "first": "2001-03",
-"age_y": 25.7,
-"dollar_vol_m": 319.4
+"age_y": 25.8,
+"dollar_vol_m": 357.5
 },
 {
 "symbol": "ICF",
 "name": "iShares Select U.S. REIT ETF",
 "theme": "Real estate",
 "first": "2001-03",
-"age_y": 25.7,
-"dollar_vol_m": 13.5
+"age_y": 25.8,
+"dollar_vol_m": 13.7
 },
 {
 "symbol": "ICLN",
 "name": "iShares Global Clean Energy ETF",
 "theme": "Solar / wind / clean energy",
 "first": "2008-07",
-"age_y": 18.3,
-"dollar_vol_m": 117.4
+"age_y": 18.4,
+"dollar_vol_m": 104.6
 },
 {
 "symbol": "ICOP",
 "name": "iShares Copper and Metals Mining ETF",
 "theme": "Copper / base metals",
 "first": "2023-06",
-"age_y": 3.4,
-"dollar_vol_m": 1.0
+"age_y": 3.5,
+"dollar_vol_m": 1.5
 },
 {
 "symbol": "IDGT",
@@ -880,71 +896,71 @@
 "theme": "Cloud / software",
 "first": "2001-09",
 "age_y": 25.2,
-"dollar_vol_m": 5.3
+"dollar_vol_m": 5.6
 },
 {
 "symbol": "IDNA",
 "name": "iShares Genomics Immunology and Healthcare ETF",
 "theme": "Biotech / genomics",
 "first": "2019-06",
-"age_y": 7.4,
-"dollar_vol_m": 1.1
+"age_y": 7.5,
+"dollar_vol_m": 1.3
 },
 {
 "symbol": "IDU",
 "name": "iShares U.S. Utilities ETF",
 "theme": "Utilities / infrastructure",
 "first": "2000-07",
-"age_y": 26.3,
-"dollar_vol_m": 18.9
+"age_y": 26.4,
+"dollar_vol_m": 16.8
 },
 {
 "symbol": "IEO",
 "name": "iShares U.S. Oil & Gas Exploration & Production ETF",
 "theme": "Oil & gas / energy",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 14.6
+"age_y": 20.5,
+"dollar_vol_m": 15.5
 },
 {
 "symbol": "IEZ",
 "name": "iShares U.S. Oil Equipment & Services ETF",
 "theme": "Oil & gas / energy",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 12.2
+"age_y": 20.5,
+"dollar_vol_m": 14.0
 },
 {
 "symbol": "IFRA",
 "name": "iShares U.S. Infrastructure ETF",
 "theme": "Utilities / infrastructure",
 "first": "2018-04",
-"age_y": 8.6,
-"dollar_vol_m": 5.8
+"age_y": 8.7,
+"dollar_vol_m": 5.9
 },
 {
 "symbol": "IGE",
 "name": "iShares North American Natural Resources ETF",
 "theme": "Oil & gas / energy",
 "first": "2001-12",
-"age_y": 24.9,
-"dollar_vol_m": 9.4
+"age_y": 25.0,
+"dollar_vol_m": 9.0
 },
 {
 "symbol": "IGF",
 "name": "iShares Global Infrastructure ETF",
 "theme": "Utilities / infrastructure",
 "first": "2008-01",
-"age_y": 18.8,
-"dollar_vol_m": 54.6
+"age_y": 18.9,
+"dollar_vol_m": 55.8
 },
 {
 "symbol": "IGPT",
 "name": "Invesco AI and Next Gen Software ETF",
 "theme": "AI / robotics / automation",
 "first": "2005-07",
-"age_y": 21.3,
-"dollar_vol_m": 17.9
+"age_y": 21.4,
+"dollar_vol_m": 17.0
 },
 {
 "symbol": "IGV",
@@ -952,39 +968,39 @@
 "theme": "Cloud / software",
 "first": "2001-08",
 "age_y": 25.3,
-"dollar_vol_m": 1394.2
+"dollar_vol_m": 1203.7
 },
 {
 "symbol": "IHAK",
 "name": "iShares Cybersecurity and Tech ETF",
 "theme": "Cybersecurity",
 "first": "2019-06",
-"age_y": 7.4,
-"dollar_vol_m": 3.2
+"age_y": 7.5,
+"dollar_vol_m": 4.5
 },
 {
 "symbol": "IHE",
 "name": "iShares U.S. Pharmaceutical ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 22.8
+"age_y": 20.5,
+"dollar_vol_m": 26.5
 },
 {
 "symbol": "IHF",
 "name": "iShares U.S. Health Care Providers ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 32.7
+"age_y": 20.5,
+"dollar_vol_m": 40.7
 },
 {
 "symbol": "IHI",
 "name": "iShares U.S. Medical Devices ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 148.7
+"age_y": 20.5,
+"dollar_vol_m": 155.2
 },
 {
 "symbol": "INCO",
@@ -992,7 +1008,7 @@
 "theme": "Consumer / retail / leisure",
 "first": "2011-09",
 "age_y": 15.2,
-"dollar_vol_m": 1.4
+"dollar_vol_m": 1.3
 },
 {
 "symbol": "IPAY",
@@ -1000,87 +1016,87 @@
 "theme": "Fintech / payments",
 "first": "2015-08",
 "age_y": 11.3,
-"dollar_vol_m": 2.7
+"dollar_vol_m": 2.8
 },
 {
 "symbol": "ITA",
 "name": "iShares U.S. Aerospace & Defense ETF",
 "theme": "Defense / aerospace",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 177.3
+"age_y": 20.5,
+"dollar_vol_m": 172.1
 },
 {
 "symbol": "ITB",
 "name": "iShares U.S. Home Construction ETF",
 "theme": "Real estate",
 "first": "2006-06",
-"age_y": 20.4,
-"dollar_vol_m": 220.5
+"age_y": 20.5,
+"dollar_vol_m": 221.7
 },
 {
 "symbol": "IXC",
 "name": "iShares Global Energy ETF",
 "theme": "Oil & gas / energy",
 "first": "2001-12",
-"age_y": 24.9,
-"dollar_vol_m": 46.8
+"age_y": 25.0,
+"dollar_vol_m": 52.7
 },
 {
 "symbol": "IXG",
 "name": "iShares Global Financial ETF",
 "theme": "Banks / financials",
 "first": "2001-12",
-"age_y": 24.9,
-"dollar_vol_m": 6.1
+"age_y": 25.0,
+"dollar_vol_m": 7.1
 },
 {
 "symbol": "IXJ",
 "name": "iShares Global Healthcare ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2001-12",
-"age_y": 24.9,
-"dollar_vol_m": 23.5
+"age_y": 25.0,
+"dollar_vol_m": 26.9
 },
 {
 "symbol": "IYC",
 "name": "iShares U.S. Consumer Discretionary ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2000-07",
-"age_y": 26.3,
-"dollar_vol_m": 11.5
+"age_y": 26.4,
+"dollar_vol_m": 16.3
 },
 {
 "symbol": "IYE",
 "name": "iShares U.S. Energy ETF",
 "theme": "Oil & gas / energy",
 "first": "2000-07",
-"age_y": 26.3,
-"dollar_vol_m": 67.4
+"age_y": 26.4,
+"dollar_vol_m": 67.7
 },
 {
 "symbol": "IYF",
 "name": "iShares U.S. Financial ETF",
 "theme": "Banks / financials",
 "first": "2000-06",
-"age_y": 26.4,
-"dollar_vol_m": 44.3
+"age_y": 26.5,
+"dollar_vol_m": 44.8
 },
 {
 "symbol": "IYG",
 "name": "iShares U.S. Financial Services ETF",
 "theme": "Banks / financials",
 "first": "2000-07",
-"age_y": 26.3,
-"dollar_vol_m": 10.8
+"age_y": 26.4,
+"dollar_vol_m": 10.7
 },
 {
 "symbol": "IYH",
 "name": "iShares U.S. Healthcare ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2000-07",
-"age_y": 26.3,
-"dollar_vol_m": 57.9
+"age_y": 26.4,
+"dollar_vol_m": 64.1
 },
 {
 "symbol": "IYJ",
@@ -1088,103 +1104,103 @@
 "theme": "Industrials / transport",
 "first": "2000-08",
 "age_y": 26.3,
-"dollar_vol_m": 18.1
+"dollar_vol_m": 18.7
 },
 {
 "symbol": "IYK",
 "name": "iShares U.S. Consumer Staples ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2000-07",
-"age_y": 26.3,
-"dollar_vol_m": 25.7
+"age_y": 26.4,
+"dollar_vol_m": 29.1
 },
 {
 "symbol": "IYM",
 "name": "iShares U.S. Basic Materials ETF",
 "theme": "Metals & mining",
 "first": "2000-07",
-"age_y": 26.3,
-"dollar_vol_m": 38.6
+"age_y": 26.4,
+"dollar_vol_m": 40.7
 },
 {
 "symbol": "IYR",
 "name": "iShares U.S. Real Estate ETF",
 "theme": "Real estate",
 "first": "2000-07",
-"age_y": 26.3,
-"dollar_vol_m": 569.8
+"age_y": 26.4,
+"dollar_vol_m": 571.6
 },
 {
 "symbol": "IYT",
 "name": "iShares U.S. Transportation ETF",
 "theme": "Industrials / transport",
 "first": "2004-02",
-"age_y": 22.7,
-"dollar_vol_m": 60.8
+"age_y": 22.8,
+"dollar_vol_m": 62.7
 },
 {
 "symbol": "JXI",
 "name": "iShares Global Utilities ETF",
 "theme": "Utilities / infrastructure",
 "first": "2006-10",
-"age_y": 20.1,
-"dollar_vol_m": 4.3
+"age_y": 20.2,
+"dollar_vol_m": 4.7
 },
 {
 "symbol": "KBE",
 "name": "State Street SPDR S&P Bank ETF",
 "theme": "Banks / financials",
 "first": "2005-12",
-"age_y": 20.9,
-"dollar_vol_m": 117.1
+"age_y": 21.0,
+"dollar_vol_m": 113.6
 },
 {
 "symbol": "KBWB",
 "name": "Invesco KBW Bank ETF",
 "theme": "Banks / financials",
 "first": "2011-11",
-"age_y": 15.0,
-"dollar_vol_m": 175.1
+"age_y": 15.1,
+"dollar_vol_m": 197.4
 },
 {
 "symbol": "KBWP",
 "name": "Invesco KBW Property & Casualty Insurance ETF",
 "theme": "Banks / financials",
 "first": "2011-01",
-"age_y": 15.8,
-"dollar_vol_m": 2.1
+"age_y": 15.9,
+"dollar_vol_m": 2.9
 },
 {
 "symbol": "KCE",
 "name": "State Street SPDR S&P Capital Markets ETF",
 "theme": "Banks / financials",
 "first": "2005-12",
-"age_y": 20.9,
-"dollar_vol_m": 3.9
+"age_y": 21.0,
+"dollar_vol_m": 4.1
 },
 {
 "symbol": "KIE",
 "name": "State Street SPDR S&P Insurance ETF",
 "theme": "Banks / financials",
 "first": "2005-12",
-"age_y": 20.9,
-"dollar_vol_m": 74.9
+"age_y": 21.0,
+"dollar_vol_m": 75.8
 },
 {
 "symbol": "KRE",
 "name": "State Street SPDR S&P Regional Banking ETF",
 "theme": "Banks / financials",
 "first": "2006-07",
-"age_y": 20.3,
-"dollar_vol_m": 1029.4
+"age_y": 20.4,
+"dollar_vol_m": 1046.7
 },
 {
 "symbol": "KSTR",
 "name": "KraneShares China Technology & Semiconductor STAR 50 Index ETF",
 "theme": "Semiconductors",
 "first": "2021-02",
-"age_y": 5.7,
-"dollar_vol_m": 4.3
+"age_y": 5.8,
+"dollar_vol_m": 4.6
 },
 {
 "symbol": "KWEB",
@@ -1192,31 +1208,31 @@
 "theme": "Internet / e-commerce",
 "first": "2013-08",
 "age_y": 13.3,
-"dollar_vol_m": 537.4
+"dollar_vol_m": 496.5
 },
 {
 "symbol": "KXI",
 "name": "iShares Global Consumer Staples ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2006-10",
-"age_y": 20.1,
-"dollar_vol_m": 7.5
+"age_y": 20.2,
+"dollar_vol_m": 8.8
 },
 {
 "symbol": "MISL",
 "name": "First Trust Indxx Aerospace & Defense ETF",
 "theme": "Defense / aerospace",
 "first": "2022-10",
-"age_y": 4.1,
-"dollar_vol_m": 1.0
+"age_y": 4.2,
+"dollar_vol_m": 1.3
 },
 {
 "symbol": "MLPA",
 "name": "Global X MLP ETF",
 "theme": "Oil & gas / energy",
 "first": "2012-05",
-"age_y": 14.5,
-"dollar_vol_m": 11.9
+"age_y": 14.6,
+"dollar_vol_m": 12.4
 },
 {
 "symbol": "MLPX",
@@ -1224,7 +1240,7 @@
 "theme": "Oil & gas / energy",
 "first": "2013-09",
 "age_y": 13.2,
-"dollar_vol_m": 28.3
+"dollar_vol_m": 29.7
 },
 {
 "symbol": "MSOS",
@@ -1232,22 +1248,22 @@
 "theme": "Consumer / retail / leisure",
 "first": "2020-08",
 "age_y": 6.3,
-"dollar_vol_m": 5.5
+"dollar_vol_m": 5.1
 },
 {
 "symbol": "MXI",
 "name": "iShares Global Materials ETF",
 "theme": "Metals & mining",
 "first": "2006-10",
-"age_y": 20.1,
-"dollar_vol_m": 3.5
+"age_y": 20.2,
+"dollar_vol_m": 3.2
 },
 {
 "symbol": "NANR",
 "name": "State Street SPDR S&P North American Natural Resources ETF",
 "theme": "Oil & gas / energy",
 "first": "2016-01",
-"age_y": 10.8,
+"age_y": 10.9,
 "dollar_vol_m": 2.4
 },
 {
@@ -1255,8 +1271,8 @@
 "name": "Northern Trust STOXX Global Broad Infrastructure ETF",
 "theme": "Utilities / infrastructure",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 4.7
+"age_y": 13.1,
+"dollar_vol_m": 4.5
 },
 {
 "symbol": "NLR",
@@ -1264,38 +1280,38 @@
 "theme": "Uranium / nuclear",
 "first": "2007-09",
 "age_y": 19.2,
-"dollar_vol_m": 50.0
+"dollar_vol_m": 46.8
 },
 {
 "symbol": "OIH",
 "name": "VanEck Oil Services ETF",
 "theme": "Oil & gas / energy",
 "first": "2001-03",
-"age_y": 25.7,
-"dollar_vol_m": 121.9
+"age_y": 25.8,
+"dollar_vol_m": 115.5
 },
 {
 "symbol": "OILK",
 "name": "ProShares K-1 Free Crude Oil ETF",
 "theme": "Oil & gas / energy",
 "first": "2016-10",
-"age_y": 10.1,
-"dollar_vol_m": 7.9
+"age_y": 10.2,
+"dollar_vol_m": 7.7
 },
 {
 "symbol": "OUNZ",
 "name": "VanEck Merk Gold ETF",
 "theme": "Gold / silver / precious metals",
 "first": "2014-06",
-"age_y": 12.4,
-"dollar_vol_m": 25.7
+"age_y": 12.5,
+"dollar_vol_m": 27.2
 },
 {
 "symbol": "PALL",
 "name": "abrdn Physical Palladium Shares ETF",
 "theme": "Gold / silver / precious metals",
 "first": "2010-02",
-"age_y": 16.7,
+"age_y": 16.8,
 "dollar_vol_m": 19.6
 },
 {
@@ -1303,40 +1319,40 @@
 "name": "Global X U.S. Infrastructure Development ETF",
 "theme": "Utilities / infrastructure",
 "first": "2017-04",
-"age_y": 9.6,
-"dollar_vol_m": 96.1
+"age_y": 9.7,
+"dollar_vol_m": 99.1
 },
 {
 "symbol": "PBD",
 "name": "Invesco Global Clean Energy ETF",
 "theme": "Solar / wind / clean energy",
 "first": "2007-07",
-"age_y": 19.3,
-"dollar_vol_m": 1.6
+"age_y": 19.4,
+"dollar_vol_m": 1.5
 },
 {
 "symbol": "PBE",
 "name": "Invesco Biotechnology & Genome ETF",
 "theme": "Biotech / genomics",
 "first": "2005-07",
-"age_y": 21.3,
-"dollar_vol_m": 1.8
+"age_y": 21.4,
+"dollar_vol_m": 2.0
 },
 {
 "symbol": "PBJ",
 "name": "Invesco Food & Beverage ETF",
 "theme": "Agriculture / food",
 "first": "2005-07",
-"age_y": 21.3,
-"dollar_vol_m": 1.1
+"age_y": 21.4,
+"dollar_vol_m": 1.2
 },
 {
 "symbol": "PBW",
 "name": "Invesco WilderHill Clean Energy ETF",
 "theme": "Solar / wind / clean energy",
 "first": "2005-04",
-"age_y": 21.6,
-"dollar_vol_m": 24.6
+"age_y": 21.7,
+"dollar_vol_m": 18.2
 },
 {
 "symbol": "PDBA",
@@ -1344,62 +1360,62 @@
 "theme": "Agriculture / food",
 "first": "2022-08",
 "age_y": 4.3,
-"dollar_vol_m": 3.3
+"dollar_vol_m": 3.1
 },
 {
 "symbol": "PEJ",
 "name": "Invesco Leisure and Entertainment ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2005-07",
-"age_y": 21.3,
-"dollar_vol_m": 3.6
+"age_y": 21.4,
+"dollar_vol_m": 3.8
 },
 {
 "symbol": "PHO",
 "name": "Invesco Water Resources ETF",
 "theme": "Utilities / infrastructure",
 "first": "2006-01",
-"age_y": 20.8,
-"dollar_vol_m": 6.9
+"age_y": 20.9,
+"dollar_vol_m": 6.5
 },
 {
 "symbol": "PHYS",
 "name": "Sprott Physical Gold Trust ETV",
 "theme": "Gold / silver / precious metals",
 "first": "2010-03",
-"age_y": 16.7,
-"dollar_vol_m": 117.2
+"age_y": 16.8,
+"dollar_vol_m": 126.6
 },
 {
 "symbol": "PICK",
 "name": "iShares MSCI Global Select Metals & Mining Producers Fund",
 "theme": "Metals & mining",
 "first": "2012-03",
-"age_y": 14.7,
-"dollar_vol_m": 45.3
+"age_y": 14.8,
+"dollar_vol_m": 46.8
 },
 {
 "symbol": "PIT",
 "name": "VanEck Commodity Strategy ETF",
 "theme": "Broad commodities",
 "first": "2022-12",
-"age_y": 3.9,
-"dollar_vol_m": 1.2
+"age_y": 4.0,
+"dollar_vol_m": 1.1
 },
 {
 "symbol": "PJP",
 "name": "Invesco Pharmaceuticals ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2005-07",
-"age_y": 21.3,
-"dollar_vol_m": 4.0
+"age_y": 21.4,
+"dollar_vol_m": 4.6
 },
 {
 "symbol": "PKB",
 "name": "Invesco Building & Construction ETF",
 "theme": "Industrials / transport",
 "first": "2005-11",
-"age_y": 21.0,
+"age_y": 21.1,
 "dollar_vol_m": 2.5
 },
 {
@@ -1407,119 +1423,119 @@
 "name": "Invesco Nasdaq Internet ETF",
 "theme": "Internet / e-commerce",
 "first": "2008-07",
-"age_y": 18.3,
-"dollar_vol_m": 2.1
+"age_y": 18.4,
+"dollar_vol_m": 2.3
 },
 {
 "symbol": "POWR",
 "name": "iShares U.S. Power Infrastructure ETF",
 "theme": "Utilities / infrastructure",
 "first": "2012-03",
-"age_y": 14.7,
-"dollar_vol_m": 6.3
+"age_y": 14.8,
+"dollar_vol_m": 6.0
 },
 {
 "symbol": "PPA",
 "name": "Invesco Aerospace & Defense ETF",
 "theme": "Defense / aerospace",
 "first": "2005-11",
-"age_y": 21.0,
-"dollar_vol_m": 38.7
+"age_y": 21.1,
+"dollar_vol_m": 38.1
 },
 {
 "symbol": "PPH",
 "name": "VanEck Pharmaceutical ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2000-02",
-"age_y": 26.7,
-"dollar_vol_m": 32.2
+"age_y": 26.8,
+"dollar_vol_m": 37.0
 },
 {
 "symbol": "PPLT",
 "name": "abrdn Physical Platinum Shares ETF",
 "theme": "Gold / silver / precious metals",
 "first": "2010-02",
-"age_y": 16.7,
-"dollar_vol_m": 36.4
+"age_y": 16.8,
+"dollar_vol_m": 35.3
 },
 {
 "symbol": "PRN",
 "name": "Invesco Dorsey Wright Industrials Momentum ETF",
 "theme": "Industrials / transport",
 "first": "2006-11",
-"age_y": 20.0,
-"dollar_vol_m": 8.2
+"age_y": 20.1,
+"dollar_vol_m": 7.5
 },
 {
 "symbol": "PSCE",
 "name": "Invesco S&P SmallCap Energy ETF",
 "theme": "Oil & gas / energy",
 "first": "2010-05",
-"age_y": 16.5,
-"dollar_vol_m": 1.4
+"age_y": 16.6,
+"dollar_vol_m": 1.2
 },
 {
 "symbol": "PSCH",
 "name": "Invesco S&P SmallCap Health Care ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2010-05",
-"age_y": 16.5,
-"dollar_vol_m": 1.2
+"age_y": 16.6,
+"dollar_vol_m": 1.4
 },
 {
 "symbol": "PSCI",
 "name": "Invesco S&P SmallCap Industrials ETF",
 "theme": "Industrials / transport",
 "first": "2010-05",
-"age_y": 16.5,
-"dollar_vol_m": 2.8
+"age_y": 16.6,
+"dollar_vol_m": 3.1
 },
 {
 "symbol": "PSI",
 "name": "Invesco Semiconductors ETF",
 "theme": "Semiconductors",
 "first": "2005-07",
-"age_y": 21.3,
-"dollar_vol_m": 65.5
+"age_y": 21.4,
+"dollar_vol_m": 63.1
 },
 {
 "symbol": "PSLV",
 "name": "Sprott Physical Silver Trust ETV",
 "theme": "Gold / silver / precious metals",
 "first": "2010-11",
-"age_y": 16.0,
-"dollar_vol_m": 158.0
+"age_y": 16.1,
+"dollar_vol_m": 140.4
 },
 {
 "symbol": "PTH",
 "name": "Invesco Dorsey Wright Healthcare Momentum ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2006-11",
-"age_y": 20.0,
-"dollar_vol_m": 2.5
+"age_y": 20.1,
+"dollar_vol_m": 2.7
 },
 {
 "symbol": "PXE",
 "name": "Invesco Energy Exploration & Production ETF",
 "theme": "Oil & gas / energy",
 "first": "2005-11",
-"age_y": 21.0,
-"dollar_vol_m": 2.1
+"age_y": 21.1,
+"dollar_vol_m": 2.0
 },
 {
 "symbol": "PXI",
 "name": "Invesco Dorsey Wright Energy Momentum ETF",
 "theme": "Oil & gas / energy",
 "first": "2006-11",
-"age_y": 20.0,
-"dollar_vol_m": 1.1
+"age_y": 20.1,
+"dollar_vol_m": 1.0
 },
 {
 "symbol": "PXJ",
 "name": "Invesco Oil & Gas Services ETF",
 "theme": "Oil & gas / energy",
 "first": "2005-11",
-"age_y": 21.0,
+"age_y": 21.1,
 "dollar_vol_m": 2.1
 },
 {
@@ -1527,8 +1543,8 @@
 "name": "First Trust NASDAQ Clean Edge Green Energy Index Fund",
 "theme": "Solar / wind / clean energy",
 "first": "2007-03",
-"age_y": 19.7,
-"dollar_vol_m": 10.3
+"age_y": 19.8,
+"dollar_vol_m": 8.5
 },
 {
 "symbol": "REET",
@@ -1536,103 +1552,103 @@
 "theme": "Real estate",
 "first": "2014-08",
 "age_y": 12.3,
-"dollar_vol_m": 76.7
+"dollar_vol_m": 79.0
 },
 {
 "symbol": "REZ",
 "name": "iShares Residential and Multisector Real Estate ETF",
 "theme": "Real estate",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 5.9
+"age_y": 19.5,
+"dollar_vol_m": 7.1
 },
 {
 "symbol": "RING",
 "name": "iShares MSCI Global Gold Miners ETF",
 "theme": "Gold miners",
 "first": "2012-03",
-"age_y": 14.7,
-"dollar_vol_m": 45.3
+"age_y": 14.8,
+"dollar_vol_m": 48.3
 },
 {
 "symbol": "ROBO",
 "name": "ROBO Global Robotics and Automation Index ETF",
 "theme": "AI / robotics / automation",
 "first": "2013-11",
-"age_y": 13.0,
-"dollar_vol_m": 16.1
+"age_y": 13.1,
+"dollar_vol_m": 14.1
 },
 {
 "symbol": "RSPD",
 "name": "Invesco S&P 500 Equal Weight Consumer Discretionary ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2006-12",
-"age_y": 19.9,
-"dollar_vol_m": 8.0
+"age_y": 20.0,
+"dollar_vol_m": 9.2
 },
 {
 "symbol": "RSPF",
 "name": "Invesco S&P 500 Equal Weight Financial ETF",
 "theme": "Banks / financials",
 "first": "2006-12",
-"age_y": 19.9,
-"dollar_vol_m": 3.7
+"age_y": 20.0,
+"dollar_vol_m": 4.3
 },
 {
 "symbol": "RSPG",
 "name": "Invesco S&P 500 Equal Weight Energy ETF",
 "theme": "Oil & gas / energy",
 "first": "2006-12",
-"age_y": 19.9,
-"dollar_vol_m": 10.2
+"age_y": 20.0,
+"dollar_vol_m": 10.3
 },
 {
 "symbol": "RSPH",
 "name": "Invesco S&P 500 Equal Weight Health Care ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2006-12",
-"age_y": 19.9,
-"dollar_vol_m": 6.2
+"age_y": 20.0,
+"dollar_vol_m": 10.2
 },
 {
 "symbol": "RSPN",
 "name": "Invesco S&P 500 Equal Weight Industrials Portfolio",
 "theme": "Industrials / transport",
 "first": "2006-12",
-"age_y": 19.9,
-"dollar_vol_m": 12.6
+"age_y": 20.0,
+"dollar_vol_m": 14.4
 },
 {
 "symbol": "RSPS",
 "name": "Invesco S&P 500 Equal Weight Consumer Staples ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2006-12",
-"age_y": 19.9,
-"dollar_vol_m": 6.5
+"age_y": 20.0,
+"dollar_vol_m": 9.9
 },
 {
 "symbol": "RSPU",
 "name": "Invesco S&P 500 Equal Weight Utilities ETF",
 "theme": "Utilities / infrastructure",
 "first": "2006-12",
-"age_y": 19.9,
-"dollar_vol_m": 3.9
+"age_y": 20.0,
+"dollar_vol_m": 4.1
 },
 {
 "symbol": "RTH",
 "name": "VanEck Retail ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2001-06",
-"age_y": 25.4,
-"dollar_vol_m": 1.2
+"age_y": 25.5,
+"dollar_vol_m": 1.4
 },
 {
 "symbol": "RWO",
 "name": "State Street SPDR Dow Jones Global Real Estate ETF",
 "theme": "Real estate",
 "first": "2008-06",
-"age_y": 18.4,
-"dollar_vol_m": 4.9
+"age_y": 18.5,
+"dollar_vol_m": 5.2
 },
 {
 "symbol": "RWR",
@@ -1640,30 +1656,30 @@
 "theme": "Real estate",
 "first": "2001-09",
 "age_y": 25.2,
-"dollar_vol_m": 29.8
+"dollar_vol_m": 29.4
 },
 {
 "symbol": "RWX",
 "name": "State Street SPDR Dow Jones International Real Estate ETF",
 "theme": "Real estate",
 "first": "2007-01",
-"age_y": 19.8,
-"dollar_vol_m": 1.0
+"age_y": 19.9,
+"dollar_vol_m": 1.1
 },
 {
 "symbol": "RXI",
 "name": "iShares Global Consumer Discretionary ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2006-10",
-"age_y": 20.1,
-"dollar_vol_m": 4.2
+"age_y": 20.2,
+"dollar_vol_m": 4.4
 },
 {
 "symbol": "SBIO",
 "name": "ALPS Medical Breakthroughs ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2015-01",
-"age_y": 11.8,
+"age_y": 11.9,
 "dollar_vol_m": 2.3
 },
 {
@@ -1671,32 +1687,32 @@
 "name": "Schwab U.S. REIT ETF",
 "theme": "Real estate",
 "first": "2011-02",
-"age_y": 15.7,
-"dollar_vol_m": 164.9
+"age_y": 15.8,
+"dollar_vol_m": 188.9
 },
 {
 "symbol": "SDCI",
 "name": "USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund",
 "theme": "Broad commodities",
 "first": "2018-04",
-"age_y": 8.6,
-"dollar_vol_m": 2.1
+"age_y": 8.7,
+"dollar_vol_m": 2.5
 },
 {
 "symbol": "SETM",
 "name": "Sprott Critical Materials ETF",
 "theme": "Metals & mining",
 "first": "2023-01",
-"age_y": 3.8,
-"dollar_vol_m": 1.1
+"age_y": 3.9,
+"dollar_vol_m": 1.0
 },
 {
 "symbol": "SGDJ",
 "name": "Sprott Junior Gold Miners ETF",
 "theme": "Gold miners",
 "first": "2015-04",
-"age_y": 11.6,
-"dollar_vol_m": 4.4
+"age_y": 11.7,
+"dollar_vol_m": 4.3
 },
 {
 "symbol": "SGDM",
@@ -1711,8 +1727,8 @@
 "name": "abrdn Physical Gold Shares ETF",
 "theme": "Gold / silver / precious metals",
 "first": "2009-10",
-"age_y": 17.1,
-"dollar_vol_m": 99.9
+"age_y": 17.2,
+"dollar_vol_m": 103.0
 },
 {
 "symbol": "SHLD",
@@ -1720,7 +1736,7 @@
 "theme": "Defense / aerospace",
 "first": "2023-09",
 "age_y": 3.2,
-"dollar_vol_m": 19.4
+"dollar_vol_m": 16.0
 },
 {
 "symbol": "SIVR",
@@ -1728,7 +1744,7 @@
 "theme": "Gold / silver / precious metals",
 "first": "2009-08",
 "age_y": 17.3,
-"dollar_vol_m": 88.2
+"dollar_vol_m": 85.7
 },
 {
 "symbol": "SKYY",
@@ -1736,47 +1752,47 @@
 "theme": "Cloud / software",
 "first": "2011-08",
 "age_y": 15.3,
-"dollar_vol_m": 45.6
+"dollar_vol_m": 44.8
 },
 {
 "symbol": "SLV",
 "name": "iShares Silver Trust",
 "theme": "Gold / silver / precious metals",
 "first": "2006-05",
-"age_y": 20.5,
-"dollar_vol_m": 1047.9
+"age_y": 20.6,
+"dollar_vol_m": 941.3
 },
 {
 "symbol": "SLVP",
 "name": "iShares MSCI Global Silver and Metals Miners ETF",
 "theme": "Gold / silver / precious metals",
 "first": "2012-03",
-"age_y": 14.7,
-"dollar_vol_m": 10.3
+"age_y": 14.8,
+"dollar_vol_m": 9.1
 },
 {
 "symbol": "SLX",
 "name": "VanEck Steel ETF",
 "theme": "Metals & mining",
 "first": "2006-11",
-"age_y": 20.0,
-"dollar_vol_m": 3.7
+"age_y": 20.1,
+"dollar_vol_m": 2.8
 },
 {
 "symbol": "SMH",
 "name": "VanEck Semiconductor ETF",
 "theme": "Semiconductors",
 "first": "2000-07",
-"age_y": 26.3,
-"dollar_vol_m": 5692.7
+"age_y": 26.4,
+"dollar_vol_m": 5696.0
 },
 {
 "symbol": "SOXQ",
 "name": "Invesco PHLX Semiconductor ETF",
 "theme": "Semiconductors",
 "first": "2021-06",
-"age_y": 5.4,
-"dollar_vol_m": 42.6
+"age_y": 5.5,
+"dollar_vol_m": 41.6
 },
 {
 "symbol": "SOXX",
@@ -1784,15 +1800,23 @@
 "theme": "Semiconductors",
 "first": "2001-08",
 "age_y": 25.3,
-"dollar_vol_m": 5031.4
+"dollar_vol_m": 5334.6
 },
 {
 "symbol": "SPPP",
 "name": "Sprott Physical Platinum and Palladium Trust",
 "theme": "Gold / silver / precious metals",
 "first": "2013-01",
-"age_y": 13.8,
-"dollar_vol_m": 7.4
+"age_y": 13.9,
+"dollar_vol_m": 7.3
+},
+{
+"symbol": "SPXN",
+"name": "ProShares S&P 500 Ex-Financials ETF",
+"theme": "Banks / financials",
+"first": "2015-10",
+"age_y": 11.2,
+"dollar_vol_m": 1.0
 },
 {
 "symbol": "STCE",
@@ -1800,22 +1824,22 @@
 "theme": "Crypto / blockchain",
 "first": "2022-08",
 "age_y": 4.3,
-"dollar_vol_m": 2.2
+"dollar_vol_m": 1.9
 },
 {
 "symbol": "TAN",
 "name": "Invesco Solar ETF",
 "theme": "Solar / wind / clean energy",
 "first": "2008-05",
-"age_y": 18.5,
-"dollar_vol_m": 66.2
+"age_y": 18.6,
+"dollar_vol_m": 60.3
 },
 {
 "symbol": "TOLZ",
 "name": "ProShares DJ Brookfield Global Infrastructure ETF",
 "theme": "Utilities / infrastructure",
 "first": "2014-04",
-"age_y": 12.6,
+"age_y": 12.7,
 "dollar_vol_m": 1.0
 },
 {
@@ -1823,48 +1847,48 @@
 "name": "Tortoise North American Pipeline ETF",
 "theme": "Oil & gas / energy",
 "first": "2015-07",
-"age_y": 11.3,
-"dollar_vol_m": 2.1
+"age_y": 11.4,
+"dollar_vol_m": 1.9
 },
 {
 "symbol": "UNG",
 "name": "United States Natural Gas Fund LP",
 "theme": "Oil & gas / energy",
 "first": "2007-05",
-"age_y": 19.5,
-"dollar_vol_m": 147.9
+"age_y": 19.6,
+"dollar_vol_m": 160.3
 },
 {
 "symbol": "URA",
 "name": "Global X Uranium ETF",
 "theme": "Uranium / nuclear",
 "first": "2010-12",
-"age_y": 15.9,
-"dollar_vol_m": 152.9
+"age_y": 16.0,
+"dollar_vol_m": 145.7
 },
 {
 "symbol": "URNJ",
 "name": "Sprott Junior Uranium Miners ETF",
 "theme": "Uranium / nuclear",
 "first": "2023-01",
-"age_y": 3.8,
-"dollar_vol_m": 1.5
+"age_y": 3.9,
+"dollar_vol_m": 1.6
 },
 {
 "symbol": "URNM",
 "name": "Sprott Uranium Miners ETF",
 "theme": "Uranium / nuclear",
 "first": "2019-12",
-"age_y": 6.9,
-"dollar_vol_m": 8.5
+"age_y": 7.0,
+"dollar_vol_m": 7.3
 },
 {
 "symbol": "USCA",
 "name": "Xtrackers MSCI USA Climate Action Equity ETF",
 "theme": "Solar / wind / clean energy",
 "first": "2023-04",
-"age_y": 3.6,
-"dollar_vol_m": 1.0
+"age_y": 3.7,
+"dollar_vol_m": 1.6
 },
 {
 "symbol": "USCI",
@@ -1879,111 +1903,111 @@
 "name": "United States 12 Month Oil",
 "theme": "Oil & gas / energy",
 "first": "2008-01",
-"age_y": 18.8,
-"dollar_vol_m": 0.8
+"age_y": 18.9,
+"dollar_vol_m": 0.7
 },
 {
 "symbol": "USO",
 "name": "United States Oil Fund",
 "theme": "Oil & gas / energy",
 "first": "2006-05",
-"age_y": 20.5,
-"dollar_vol_m": 852.3
+"age_y": 20.6,
+"dollar_vol_m": 766.3
 },
 {
 "symbol": "USRT",
 "name": "iShares Core U.S. REIT ETF",
 "theme": "Real estate",
 "first": "2007-06",
-"age_y": 19.4,
-"dollar_vol_m": 44.8
+"age_y": 19.5,
+"dollar_vol_m": 51.0
 },
 {
 "symbol": "UTES",
 "name": "Virtus Reaves Utilities ETF",
 "theme": "Utilities / infrastructure",
 "first": "2015-10",
-"age_y": 11.1,
-"dollar_vol_m": 13.4
+"age_y": 11.2,
+"dollar_vol_m": 12.4
 },
 {
 "symbol": "VAW",
 "name": "Vanguard Materials ETF",
 "theme": "Metals & mining",
 "first": "2004-02",
-"age_y": 22.7,
-"dollar_vol_m": 14.3
+"age_y": 22.8,
+"dollar_vol_m": 15.0
 },
 {
 "symbol": "VCR",
 "name": "Vanguard Consumer Discretion ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2004-02",
-"age_y": 22.7,
-"dollar_vol_m": 22.9
+"age_y": 22.8,
+"dollar_vol_m": 23.7
 },
 {
 "symbol": "VDC",
 "name": "Vanguard Consumer Staples ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2004-02",
-"age_y": 22.7,
-"dollar_vol_m": 37.9
+"age_y": 22.8,
+"dollar_vol_m": 39.8
 },
 {
 "symbol": "VDE",
 "name": "Vanguard Energy ETF",
 "theme": "Oil & gas / energy",
 "first": "2004-10",
-"age_y": 22.1,
-"dollar_vol_m": 101.1
+"age_y": 22.2,
+"dollar_vol_m": 97.4
 },
 {
 "symbol": "VEGI",
 "name": "iShares MSCI Agriculture Producers ETF",
 "theme": "Agriculture / food",
 "first": "2012-03",
-"age_y": 14.7,
-"dollar_vol_m": 2.2
+"age_y": 14.8,
+"dollar_vol_m": 1.9
 },
 {
 "symbol": "VFH",
 "name": "Vanguard Financials ETF",
 "theme": "Banks / financials",
 "first": "2004-02",
-"age_y": 22.7,
-"dollar_vol_m": 77.4
+"age_y": 22.8,
+"dollar_vol_m": 81.7
 },
 {
 "symbol": "VHT",
 "name": "Vanguard Health Care ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2004-02",
-"age_y": 22.7,
-"dollar_vol_m": 73.9
+"age_y": 22.8,
+"dollar_vol_m": 81.3
 },
 {
 "symbol": "VIS",
 "name": "Vanguard Industrials ETF",
 "theme": "Industrials / transport",
 "first": "2004-10",
-"age_y": 22.1,
-"dollar_vol_m": 38.9
+"age_y": 22.2,
+"dollar_vol_m": 41.3
 },
 {
 "symbol": "VNQ",
 "name": "Vanguard Real Estate ETF",
 "theme": "Real estate",
 "first": "2004-10",
-"age_y": 22.1,
-"dollar_vol_m": 337.0
+"age_y": 22.2,
+"dollar_vol_m": 350.0
 },
 {
 "symbol": "VNQI",
 "name": "Vanguard Global ex-U.S. Real Estate ETF",
 "theme": "Real estate",
 "first": "2010-11",
-"age_y": 16.0,
+"age_y": 16.1,
 "dollar_vol_m": 13.4
 },
 {
@@ -1991,8 +2015,16 @@
 "name": "Vanguard Utilities ETF",
 "theme": "Utilities / infrastructure",
 "first": "2004-02",
-"age_y": 22.7,
-"dollar_vol_m": 53.4
+"age_y": 22.8,
+"dollar_vol_m": 55.5
+},
+{
+"symbol": "WCBR",
+"name": "WisdomTree Cybersecurity Fund",
+"theme": "Cybersecurity",
+"first": "2021-01",
+"age_y": 5.9,
+"dollar_vol_m": 1.5
 },
 {
 "symbol": "WCLD",
@@ -2000,199 +2032,199 @@
 "theme": "Cloud / software",
 "first": "2019-09",
 "age_y": 7.2,
-"dollar_vol_m": 7.6
+"dollar_vol_m": 7.1
 },
 {
 "symbol": "WGMI",
 "name": "CoinShares Bitcoin Mining and Digital Power ETF",
 "theme": "Crypto / blockchain",
 "first": "2022-02",
-"age_y": 4.7,
-"dollar_vol_m": 8.1
+"age_y": 4.8,
+"dollar_vol_m": 7.5
 },
 {
 "symbol": "WTAI",
 "name": "WisdomTree Artificial Intelligence and Innovation Fund",
 "theme": "AI / robotics / automation",
 "first": "2021-12",
-"age_y": 4.9,
-"dollar_vol_m": 3.1
+"age_y": 5.0,
+"dollar_vol_m": 3.0
 },
 {
 "symbol": "XAR",
 "name": "State Street SPDR S&P Aerospace & Defense ETF",
 "theme": "Defense / aerospace",
 "first": "2011-10",
-"age_y": 15.1,
-"dollar_vol_m": 69.6
+"age_y": 15.2,
+"dollar_vol_m": 70.4
 },
 {
 "symbol": "XBI",
 "name": "State Street SPDR S&P Biotech ETF",
 "theme": "Biotech / genomics",
 "first": "2006-03",
-"age_y": 20.7,
-"dollar_vol_m": 1389.0
+"age_y": 20.8,
+"dollar_vol_m": 1446.5
 },
 {
 "symbol": "XES",
 "name": "State Street SPDR S&P Oil & Gas Equipment & Services ETF",
 "theme": "Oil & gas / energy",
 "first": "2006-07",
-"age_y": 20.3,
-"dollar_vol_m": 9.9
+"age_y": 20.4,
+"dollar_vol_m": 9.4
 },
 {
 "symbol": "XHB",
 "name": "State Street SPDR S&P Homebuilders ETF",
 "theme": "Real estate",
 "first": "2006-03",
-"age_y": 20.7,
-"dollar_vol_m": 245.4
+"age_y": 20.8,
+"dollar_vol_m": 238.9
 },
 {
 "symbol": "XHE",
 "name": "State Street SPDR S&P Health Care Equipment ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2011-02",
-"age_y": 15.7,
-"dollar_vol_m": 2.6
+"age_y": 15.8,
+"dollar_vol_m": 2.7
 },
 {
 "symbol": "XHS",
 "name": "State Street SPDR S&P Health Care Services ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2011-10",
-"age_y": 15.1,
-"dollar_vol_m": 3.4
+"age_y": 15.2,
+"dollar_vol_m": 4.2
 },
 {
 "symbol": "XLB",
 "name": "State Street Materials Select Sector SPDR ETF",
 "theme": "Metals & mining",
 "first": "1999-01",
-"age_y": 27.8,
-"dollar_vol_m": 583.2
+"age_y": 27.9,
+"dollar_vol_m": 605.0
 },
 {
 "symbol": "XLE",
 "name": "State Street Energy Select Sector SPDR ETF",
 "theme": "Oil & gas / energy",
 "first": "1999-01",
-"age_y": 27.8,
-"dollar_vol_m": 1985.3
+"age_y": 27.9,
+"dollar_vol_m": 1998.5
 },
 {
 "symbol": "XLF",
 "name": "State Street Financial Select Sector SPDR ETF",
 "theme": "Banks / financials",
 "first": "1999-01",
-"age_y": 27.8,
-"dollar_vol_m": 1891.6
+"age_y": 27.9,
+"dollar_vol_m": 1983.8
 },
 {
 "symbol": "XLI",
 "name": "State Street Industrial Select Sector SPDR ETF",
 "theme": "Industrials / transport",
 "first": "1999-01",
-"age_y": 27.8,
-"dollar_vol_m": 1296.0
+"age_y": 27.9,
+"dollar_vol_m": 1336.7
 },
 {
 "symbol": "XLP",
 "name": "State Street Consumer Staples Select Sector SPDR ETF",
 "theme": "Consumer / retail / leisure",
 "first": "1999-01",
-"age_y": 27.8,
-"dollar_vol_m": 1002.9
+"age_y": 27.9,
+"dollar_vol_m": 1172.1
 },
 {
 "symbol": "XLRE",
 "name": "State Street Real Estate Select Sector SPDR ETF",
 "theme": "Real estate",
 "first": "2015-11",
-"age_y": 11.0,
-"dollar_vol_m": 251.4
+"age_y": 11.1,
+"dollar_vol_m": 272.0
 },
 {
 "symbol": "XLU",
 "name": "State Street Utilities Select Sector SPDR ETF",
 "theme": "Utilities / infrastructure",
 "first": "1999-01",
-"age_y": 27.8,
-"dollar_vol_m": 1004.6
+"age_y": 27.9,
+"dollar_vol_m": 1030.2
 },
 {
 "symbol": "XLV",
 "name": "State Street Health Care Select Sector SPDR ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "1999-01",
-"age_y": 27.8,
-"dollar_vol_m": 1587.4
+"age_y": 27.9,
+"dollar_vol_m": 1735.0
 },
 {
 "symbol": "XLY",
 "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
 "theme": "Consumer / retail / leisure",
 "first": "1999-01",
-"age_y": 27.8,
-"dollar_vol_m": 854.0
+"age_y": 27.9,
+"dollar_vol_m": 885.9
 },
 {
 "symbol": "XME",
 "name": "State Street SPDR S&P Metals & Mining ETF",
 "theme": "Metals & mining",
 "first": "2006-07",
-"age_y": 20.3,
-"dollar_vol_m": 216.3
+"age_y": 20.4,
+"dollar_vol_m": 195.0
 },
 {
 "symbol": "XOP",
 "name": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
 "theme": "Oil & gas / energy",
 "first": "2006-07",
-"age_y": 20.3,
-"dollar_vol_m": 576.4
+"age_y": 20.4,
+"dollar_vol_m": 566.0
 },
 {
 "symbol": "XPH",
 "name": "State Street SPDR S&P Pharmaceuticals ETF",
 "theme": "Healthcare / pharma / devices",
 "first": "2006-07",
-"age_y": 20.3,
-"dollar_vol_m": 8.4
+"age_y": 20.4,
+"dollar_vol_m": 10.7
 },
 {
 "symbol": "XRT",
 "name": "State Street SPDR S&P Retail ETF",
 "theme": "Consumer / retail / leisure",
 "first": "2006-07",
-"age_y": 20.3,
-"dollar_vol_m": 387.9
+"age_y": 20.4,
+"dollar_vol_m": 382.2
 },
 {
 "symbol": "XSD",
 "name": "State Street SPDR S&P Semiconductor ETF",
 "theme": "Semiconductors",
 "first": "2006-03",
-"age_y": 20.7,
-"dollar_vol_m": 68.3
+"age_y": 20.8,
+"dollar_vol_m": 63.7
 },
 {
 "symbol": "XSW",
 "name": "State Street SPDR S&P Software & Services ETF",
 "theme": "Cloud / software",
 "first": "2011-10",
-"age_y": 15.1,
-"dollar_vol_m": 11.4
+"age_y": 15.2,
+"dollar_vol_m": 11.6
 },
 {
 "symbol": "XTN",
 "name": "State Street SPDR S&P Transportation ETF",
 "theme": "Industrials / transport",
 "first": "2011-02",
-"age_y": 15.7,
-"dollar_vol_m": 7.2
+"age_y": 15.8,
+"dollar_vol_m": 7.6
 }
 ]
 }
