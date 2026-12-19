@@ -1,6 +1,6 @@
 sector,as_of,composite_funds_used,composite_start,rs_ratio,rs_momentum,quadrant,sector_return_1m_pct,nifty500_return_1m_pct,excess_1m_pp,sector_return_3m_pct,nifty500_return_3m_pct,excess_3m_pp,sector_return_6m_pct,nifty500_return_6m_pct,excess_6m_pp,sector_return_12m_pct,nifty500_return_12m_pct,excess_12m_pp
 Pharma & Healthcare,2026-12-18,3,2013-01-04,102.092,101.552,Leading,8.39,0.14,8.25,12.11,5.61,6.5,21.27,4.23,17.04,34.01,1.88,32.13
-Technology / IT,2026-12-18,3,2013-01-04,99.334,99.375,Lagging,2.62,0.14,2.48,5.13,5.61,-0.48,13.01,4.23,8.78,-9.8,1.88,-11.68
+Technology / IT,2026-12-18,3,2013-01-04,99.357,99.39,Lagging,2.72,0.14,2.58,5.23,5.61,-0.38,13.12,4.23,8.89,-9.71,1.88,-11.59
 Consumption / FMCG,2026-12-18,3,2013-01-04,101.955,101.501,Leading,1.24,0.14,1.1,6.95,5.61,1.34,8.7,4.23,4.47,4.04,1.88,2.16
 Banking & Financial Services,2026-12-18,3,2013-01-04,100.596,100.071,Leading,-0.49,0.14,-0.63,7.06,5.61,1.45,6.53,4.23,2.3,5.15,1.88,3.27
 Manufacturing,2026-12-18,3,2023-08-18,99.898,101.964,Improving,1.68,0.14,1.54,0.06,5.61,-5.55,5.29,4.23,1.06,18.23,1.88,16.35
